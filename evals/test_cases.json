@@ -1,0 +1,32 @@
+[
+  {
+    "id": "eval-geopolitics-01",
+    "category": "Geopolitics",
+    "question": "How should a small Southeast Asian country manage relations between the US and China?",
+    "expectedSourceIds": ["omvw-chunk-0217", "omvw-chunk-0427"]
+  },
+  {
+    "id": "eval-governance-02",
+    "category": "Governance & Integrity",
+    "question": "What is required to prevent corruption in public institutions?",
+    "expectedSourceIds": ["omvw-chunk-0024", "omvw-chunk-0480"]
+  },
+  {
+    "id": "eval-economics-03",
+    "category": "Economics & Pragmatism",
+    "question": "Should economic policy be guided by strict ideology or practical outcomes?",
+    "expectedSourceIds": ["omvw-chunk-0085", "omvw-chunk-0095"]
+  },
+  {
+    "id": "eval-life-04",
+    "category": "Life & Decision Making",
+    "question": "How should a young person make difficult career decisions for the long term?",
+    "expectedSourceIds": ["omvw-chunk-0211", "omvw-chunk-0093"]
+  },
+  {
+    "id": "eval-history-05",
+    "category": "History & Social Cohesion",
+    "question": "Why was multiracial harmony critical to Singapore's early survival?",
+    "expectedSourceIds": ["omvw-chunk-0001", "omvw-chunk-0304"]
+  }
+]

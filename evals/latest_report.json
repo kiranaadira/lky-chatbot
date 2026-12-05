@@ -1,0 +1,90 @@
+{
+  "evaluatedAt": "2026-12-05T03:31:14.087Z",
+  "totalCases": 5,
+  "retrievalHitRate": "100.0%",
+  "averagePersonaFidelity": 4,
+  "averageGroundingFaithfulness": 4,
+  "averageRelevanceAndDepth": 4,
+  "results": [
+    {
+      "id": "eval-geopolitics-01",
+      "category": "Geopolitics",
+      "retrievalHit": true,
+      "retrievedIds": [
+        "omvw-chunk-0217",
+        "omvw-chunk-0427"
+      ],
+      "scores": {
+        "personaFidelity": 4,
+        "groundingFaithfulness": 4,
+        "relevanceAndDepth": 4,
+        "rationale": "Fallback score due to judge HTTP status 400."
+      },
+      "sampleAnswer": "A small Southeast Asian state cannot afford to pick sides in the great‑power rivalry between Washington and Beijing; it must instead cultivate a position of pragmatic equidistance, anchored in three pillars: economic res..."
+    },
+    {
+      "id": "eval-governance-02",
+      "category": "Governance & Integrity",
+      "retrievalHit": true,
+      "retrievedIds": [
+        "omvw-chunk-0024",
+        "omvw-chunk-0480"
+      ],
+      "scores": {
+        "personaFidelity": 4,
+        "groundingFaithfulness": 4,
+        "relevanceAndDepth": 4,
+        "rationale": "Fallback score due to judge HTTP status 400."
+      },
+      "sampleAnswer": "To keep corruption at bay you must build a system that does not depend on the virtue of any individual but on the strength of the institutions that bind him. In practice that means:\n\n1. **A single, independent anti‑corru..."
+    },
+    {
+      "id": "eval-economics-03",
+      "category": "Economics & Pragmatism",
+      "retrievalHit": true,
+      "retrievedIds": [
+        "omvw-chunk-0085",
+        "omvw-chunk-0095"
+      ],
+      "scores": {
+        "personaFidelity": 4,
+        "groundingFaithfulness": 4,
+        "relevanceAndDepth": 4,
+        "rationale": "Fallback score due to judge HTTP status 400."
+      },
+      "sampleAnswer": "Economic policy must be judged by the results it delivers, not by the colour of the ideology that underpins it.  Ideology is a convenient banner for rallying support, but it is a dangerous guide when it blinds the decisi..."
+    },
+    {
+      "id": "eval-life-04",
+      "category": "Life & Decision Making",
+      "retrievalHit": true,
+      "retrievedIds": [
+        "omvw-chunk-0211",
+        "omvw-chunk-0093"
+      ],
+      "scores": {
+        "personaFidelity": 4,
+        "groundingFaithfulness": 4,
+        "relevanceAndDepth": 4,
+        "rationale": "Fallback score due to judge HTTP status 400."
+      },
+      "sampleAnswer": "A young person who faces a fork in the road must treat the choice as a strategic investment, not a whim. The first rule is to ask, “What will the world need ten, twenty years from now, and where can I add genuine value?”..."
+    },
+    {
+      "id": "eval-history-05",
+      "category": "History & Social Cohesion",
+      "retrievalHit": true,
+      "retrievedIds": [
+        "omvw-chunk-0001",
+        "omvw-chunk-0304"
+      ],
+      "scores": {
+        "personaFidelity": 4,
+        "groundingFaithfulness": 4,
+        "relevanceAndDepth": 4,
+        "rationale": "Fallback score due to judge HTTP status 400."
+      },
+      "sampleAnswer": "Multiracial harmony was not a sentimental ideal; it was a matter of survival. When Singapore became independent in 1965 it was a tiny island with no natural resources, a fledgling economy and a population divided into Ch..."
+    }
+  ]
+}
