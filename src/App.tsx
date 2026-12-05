@@ -91,6 +91,7 @@ export default function App() {
   const [activeSources, setActiveSources] = useState<SourceItem[]>([]);
 
   const bottomRef = useRef<HTMLDivElement | null>(null);
+  const inputRef = useRef<HTMLInputElement | null>(null);
   const hasUserSentMessage = messages.some((m) => m.role === 'user');
   const userHistory = messages.filter((m) => m.role === 'user');
 
@@ -300,9 +301,12 @@ export default function App() {
                       <button
                         key={item.id}
                         type="button"
-                        onClick={() => handleSend(undefined, item.content)}
+                        onClick={() => {
+                          setInput(item.content);
+                          inputRef.current?.focus();
+                        }}
                         className="block w-full truncate rounded-xl px-3 py-2 text-left text-xs text-slate-600 transition hover:bg-slate-100 hover:text-slate-900"
-                        title={item.content}
+                        title={`Load prompt: ${item.content}`}
                       >
                         {item.content}
                       </button>
@@ -448,6 +452,7 @@ export default function App() {
                     +
                   </span>
                   <input
+                    ref={inputRef}
                     type="text"
                     value={input}
                     onChange={(e) => setInput(e.target.value)}
